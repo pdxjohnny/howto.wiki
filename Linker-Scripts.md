@@ -1,0 +1,1 @@
+www.linuxselfhelp.com/gnu/ld/html_chapter/ld_toc.html
