@@ -15,7 +15,7 @@ sudo apt-get install -y python-dev python-numpy libtbb2 libtbb-dev \
 ```console
 sudo pacman -Syu
 # Optional
-sudo pacman -Sy libraw1394 cuda
+sudo pacman -Sy libraw1394 cuda vtk
 ```
 
 ## Install
