@@ -35,3 +35,5 @@ m(80) for monthly payment on $80k
 7. [Buying, Selling, and Setting Up a New Manufactured Structure](https://multco.us/assessment-taxation/buying-selling-and-setting-new-manufactured-structure)
 8. [Taxes and Forms for Buying Manufactured Home](http://www.oregon.gov/bcd/man-home-own/Pages/man-home-owner.aspx)
 9. [Manufactured Home Buying Form Documentation](http://www.oregon.gov/bcd/man-home-own/Documents/ManHomeOwnDocTransacGuideInteractive.pdf)
+10. [Manufactured Home Ownership Document Application for New and Used Homes](http://www.oregon.gov/bcd/FormsLibrary/2952.pdf)
+11. [Application For Recording Manufactured Home As Real Property](http://www.oregon.gov/bcd/Formslibrary/5176.pdf)
