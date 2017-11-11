@@ -32,3 +32,4 @@ m(80) for monthly payment on $80k
 4. [Zoning](https://www.portlandoregon.gov/bps/title33_complete_print.pdf)
 5. [Property Zoning](https://www.portlandmaps.com/detail/zoning/)
 6. [Manufactured Home Plan Review](https://www.portlandoregon.gov/bds/article/102903)
+7. [Buying, Selling, and Setting Up a New Manufactured Structure](https://multco.us/assessment-taxation/buying-selling-and-setting-new-manufactured-structure)
