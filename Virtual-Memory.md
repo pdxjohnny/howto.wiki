@@ -73,3 +73,7 @@ Increasing associativity is used when we cant add more sets. We can increase the
 size, this might waste more space, and it might require more interactions with disk
 when swapping. You then need less TLB entries per process. If we have lots of processes
 this is attractive because we could store a whole process in one entry if the page is large.
+
+### Topological address
+
+rank, asdflkjasdfkljasldfkj (fill in)
