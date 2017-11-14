@@ -63,3 +63,13 @@ management is typically done in software.
 ### ASID
 Added information to ensure the virtual address in the TLB is pointing
 to a page which is owned by the requesting process.
+
+### Preemptive L1 Lookup
+We are given two parts of a partially translated virtual address. We can use the bits
+which above the tag bits to start the lookup in the L1 cache. When the TLB completes
+we use its output to complete the L1 lookup (now that we have the tag bits).
+
+Increasing associativity is used when we cant add more sets. We can increase the page
+size, this might waste more space, and it might require more interactions with disk
+when swapping. You then need less TLB entries per process. If we have lots of processes
+this is attractive because we could store a whole process in one entry if the page is large.
