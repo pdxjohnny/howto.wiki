@@ -1,6 +1,6 @@
 ## Package Including C Code
 
-Use the [setup.py](https://cgit.freedesktop.org/dbus/dbus-python/plain/setup.py) file (reproduced below) as an example.
+Use the [setup.py](https://cgit.freedesktop.org/dbus/dbus-python/plain/setup.py) file from dbus-python (reproduced below) as an example.
 
 ```python
 #!/usr/bin/env python
