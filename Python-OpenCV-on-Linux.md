@@ -49,8 +49,8 @@ cmake -DCMAKE_BUILD_TYPE=Release \
   -DCUDA_NVCC_FLAGS="-D_FORCE_INLINES" \
   -DCMAKE_INSTALL_PREFIX=$(python3 -c "import sys; print(sys.prefix)") \
   -DPYTHON3_EXECUTABLE=/usr/bin/python3 \
-  -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m \
-  -DPYTHON3__NUMPY_INCLUDE_DIRS=~/.tensorflow/lib/python3.6/site-packages/numpy/core/include/ \
+  -DPYTHON_INCLUDE_DIR=/usr/include/python3.5m \
+  -DPYTHON3__NUMPY_INCLUDE_DIRS=/usr/local/lib/python3.5/dist-packages/numpy/core/include/ \
   -DOPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-3.3.1/modules -DBUILD_opencv_legacy=OFF \
   ..
 make -j $(((nproc)+1))
