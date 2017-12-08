@@ -18,6 +18,17 @@ sudo pacman -Syu
 sudo pacman -Sy libraw1394 cuda vtk
 ```
 
+### Solus
+
+```console
+sudo eopkg install -y -c system.devel
+sudo eopkg install -y intel-tbb intel-tbb-devel libjpeg-turbo-devel libjpeg-turbo \
+  jasper jasper-devel libpng libpng-devel python3-devel ffmpeg-devel pkg-config
+sudo eopkg install -y \
+  https://archive.solus-project.com/unstable/libd/libdc1394/libdc1394-devel-2.2.3-1-1-x86_64.eopkg \
+  https://archive.solus-project.com/unstable/libd/libdc1394/libdc1394-2.2.3-1-1-x86_64.eopkg
+```
+
 ## Install
 
 ```console
