@@ -19,7 +19,8 @@ install $repo $version
 repo="nvidia-docker"
 version="2.0.2+docker17.12.0-1"
 install $repo $version
-EOF
+
 sudo systemctl restart docker
 docker info | grep nvidia && echo 'Success!'
+EOF
 ```
