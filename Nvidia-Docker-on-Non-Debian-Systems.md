@@ -1,11 +1,10 @@
 ```bash
-#!/bin/bash
-
+bash << 'EOF'
 install () {
   git clone git@github.com:NVIDIA/${1}.git
   cd nvidia-docker/
   git checkout gh-pages
-  dpkg -i --force-all "debian9/amd64/*${2}*.deb"
+  sudo dpkg -i --force-all "debian9/amd64/*${2}*.deb"
   cd ..
 }
 
@@ -20,4 +19,5 @@ install $repo $version
 repo="nvidia-docker"
 version="2.0.2+docker17.12.0-1"
 install $repo $version
+EOF
 ```
