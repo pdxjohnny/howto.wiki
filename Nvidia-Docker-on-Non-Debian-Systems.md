@@ -4,7 +4,7 @@ install () {
   git clone git@github.com:NVIDIA/${1}.git
   cd $repo
   git checkout gh-pages
-  sudo dpkg -i --force-all "debian9/amd64/*${2}*.deb"
+  sudo dpkg -i --force-all debian9/amd64/*${2}*.deb
   cd ..
 }
 
