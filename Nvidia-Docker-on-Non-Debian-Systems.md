@@ -2,7 +2,7 @@
 bash << 'EOF'
 install () {
   git clone git@github.com:NVIDIA/${1}.git
-  cd nvidia-docker/
+  cd $repo
   git checkout gh-pages
   sudo dpkg -i --force-all "debian9/amd64/*${2}*.deb"
   cd ..
@@ -10,7 +10,7 @@ install () {
 
 repo="libnvidia-container"
 version="1.0.0~alpha.2-1"
-install $repo
+install $repo $version
 
 repo="nvidia-container-runtime"
 version="1.1.1+docker17.12.0-1"
