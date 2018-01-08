@@ -21,6 +21,7 @@ version="2.0.2+docker17.12.0-1"
 install $repo $version
 
 sudo systemctl restart docker
-docker info | grep nvidia && echo 'Success!'
+sudo ln -s /usr/lib64/x86_64-linux-gnu/libnvidia-container.so.1 /usr/lib/
+docker run --runtime nvidia alpine /bin/echo 'Success!
 EOF
 ```
